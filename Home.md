@@ -1,4 +1,4 @@
-# Welcome to the copytoclipboard wiki!
+# Copy To Clipboard Wiki
 
 Small function that copies into the clipboard the content of the element specified by the ID passed as a parameter. **This solution does not use Flash nor needs other libraries/frameworks** (even when there's a jQuery version too)
 
